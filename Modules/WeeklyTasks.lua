@@ -136,8 +136,8 @@ MR:RegisterModule({
             questIds = { 93889, 91966 },
             tooltipFunc = function(tip)
                 local variants = {
-                    { quest = 93889, name = "Midnight: Saltheril's Soiree" },
-                    { quest = 91966, name = "Saltheril's Soiree" },
+                    { quest = 93889, name = L["Weekly_Soiree_Midnight"] },
+                    { quest = 91966, name = L["Weekly_Soiree_Base"] },
                 }
 
                 local completedName = nil
@@ -297,3 +297,4 @@ MR:RegisterModule({
         },
     },
 })
+

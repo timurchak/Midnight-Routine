@@ -412,6 +412,8 @@ L["Tooltip_Pick_Activity"] = "  Pick Delves, Dungeons, Raids, or PvP in Silvermo
 L["Tooltip_No_Assignment"] = "|cffaaaaaa? Active assignment not yet detected.|r"
 L["Tooltip_Visit_Silvermoon"] = "  Visit Silvermoon to reveal this week's assignment."
 L["Tooltip_No_Soiree"] = "|cffaaaaaa? No Soiree variant active.|r"
+L["Weekly_Soiree_Midnight"] = "Midnight: Saltheril's Soiree"
+L["Weekly_Soiree_Base"] = "Saltheril's Soiree"
 L["SA_Temple"] = "What Remains of a Temple Broken"
 L["SA_Ours"] = "Ours Once More!"
 L["SA_Hunter"] = "A Hunter's Regret"
@@ -458,3 +460,4 @@ L["WB_Echo_Note"] = "World Boss — Azj-Kahet"
 L["TW_DungeonTitle"] = "Dungeon"
 L["TW_Weekly_Label"] = "|cff66ccffTimewalking Weekly:|r"
 L["TW_Weekly_Note"] = "Complete 5 Timewalking dungeons for the weekly cache"
+
